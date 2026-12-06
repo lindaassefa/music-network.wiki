@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="760" viewBox="0 0 1080 760">
+  <rect width="1080" height="760" fill="#fff4f8"/>
+  <text x="24" y="32" font-family="Georgia, serif" font-size="22" fill="#241018">MuseLink class diagram</text>
+  <g font-family="ui-sans-serif, sans-serif" font-size="12" fill="#241018">
+    <g>
+      <rect x="24" y="52" width="170" height="92" fill="#ffffff" stroke="#241018"/>
+      <text x="32" y="72" font-weight="700">User</text>
+      <text x="32" y="92">_id</text>
+      <text x="32" y="108">username</text>
+      <text x="32" y="124">role, profileVisibility</text>
+    </g>
+    <g>
+      <rect x="230" y="52" width="190" height="92" fill="#ffffff" stroke="#241018"/>
+      <text x="238" y="72" font-weight="700">Artist</text>
+      <text x="238" y="92">stageName, genres</text>
+      <text x="238" y="108">instruments</text>
+      <text x="238" y="124">seeking</text>
+    </g>
+    <g>
+      <rect x="456" y="52" width="190" height="92" fill="#ffffff" stroke="#241018"/>
+      <text x="464" y="72" font-weight="700">Producer</text>
+      <text x="464" y="92">studioName</text>
+      <text x="464" y="108">daw</text>
+      <text x="464" y="124">specialties</text>
+    </g>
+    <g>
+      <rect x="682" y="52" width="250" height="92" fill="#ffffff" stroke="#241018"/>
+      <text x="690" y="72" font-weight="700">IndustryProfessional</text>
+      <text x="690" y="92">organization</text>
+      <text x="690" y="108">jobTitle</text>
+      <text x="690" y="124">focusArea</text>
+    </g>
+    <path d="M109 144 L109 168 L325 168 L325 144" fill="none" stroke="#241018"/>
+    <path d="M109 168 L551 168 L551 144" fill="none" stroke="#241018"/>
+    <path d="M109 168 L807 168 L807 144" fill="none" stroke="#241018"/>
+    <polygon points="109,144 103,156 115,156" fill="#ffffff" stroke="#241018"/>
+    <text x="214" y="186">User is the parent of Artist, Producer, and IndustryProfessional</text>
+    <g>
+      <rect x="24" y="214" width="190" height="92" fill="#ffffff" stroke="#241018"/>
+      <text x="32" y="234" font-weight="700">PortfolioItem</text>
+      <text x="32" y="254">title</text>
+      <text x="32" y="270">roleOnTrack</text>
+      <text x="32" y="286">year</text>
+    </g>
+    <g>
+      <rect x="240" y="214" width="190" height="92" fill="#ffffff" stroke="#241018"/>
+      <text x="248" y="234" font-weight="700">Opportunity</text>
+      <text x="248" y="254">title, kind</text>
+      <text x="248" y="270">compensation</text>
+      <text x="248" y="286">status</text>
+    </g>
+    <g>
+      <rect x="456" y="214" width="170" height="92" fill="#ffffff" stroke="#241018"/>
+      <text x="464" y="234" font-weight="700">Application</text>
+      <text x="464" y="254">message</text>
+      <text x="464" y="270">status</text>
+    </g>
+    <g>
+      <rect x="652" y="214" width="160" height="92" fill="#ffffff" stroke="#241018"/>
+      <text x="660" y="234" font-weight="700">Review</text>
+      <text x="660" y="254">body</text>
+    </g>
+    <g>
+      <rect x="838" y="214" width="210" height="92" fill="#ffffff" stroke="#241018"/>
+      <text x="846" y="234" font-weight="700">Activity</text>
+      <text x="846" y="254">verb</text>
+      <text x="846" y="270">summary</text>
+    </g>
+    <g>
+      <rect x="24" y="340" width="160" height="76" fill="#ffffff" stroke="#241018"/>
+      <text x="32" y="360" font-weight="700">Follow</text>
+      <text x="32" y="380">follower, followee</text>
+      <text x="32" y="396">createdAt</text>
+    </g>
+    <g>
+      <rect x="210" y="340" width="190" height="76" fill="#ffffff" stroke="#241018"/>
+      <text x="218" y="360" font-weight="700">Track</text>
+      <text x="218" y="380">itunesId, name</text>
+      <text x="218" y="396">artistName</text>
+    </g>
+    <g>
+      <rect x="426" y="340" width="150" height="76" fill="#ffffff" stroke="#241018"/>
+      <text x="434" y="360" font-weight="700">Bookmark</text>
+      <text x="434" y="380">user, track</text>
+      <text x="434" y="396">createdAt</text>
+    </g>
+    <g>
+      <rect x="602" y="340" width="220" height="92" fill="#ffffff" stroke="#241018"/>
+      <text x="610" y="360" font-weight="700">CatalogArtist</text>
+      <text x="610" y="380">mbid, name</text>
+      <text x="610" y="396">artistType</text>
+      <text x="610" y="412">country</text>
+    </g>
+    <g>
+      <rect x="848" y="340" width="200" height="76" fill="#ffffff" stroke="#241018"/>
+      <text x="856" y="360" font-weight="700">ArtistBookmark</text>
+      <text x="856" y="380">user, artist</text>
+      <text x="856" y="396">createdAt</text>
+    </g>
+    <text x="24" y="470" font-weight="700">Relationships</text>
+    <text x="24" y="494">User 1  * PortfolioItem : owns</text>
+    <text x="24" y="514">User 1  * Opportunity : posts</text>
+    <text x="24" y="534">Opportunity 1  * Application : receives</text>
+    <text x="24" y="554">User 1  * Application : submits</text>
+    <text x="24" y="574">User 1  * Review : writes</text>
+    <text x="24" y="594">User 1  * Activity : performs</text>
+    <text x="520" y="494">User *  * User through Follow</text>
+    <text x="520" y="514">User *  * Track through Bookmark</text>
+    <text x="520" y="534">Track 1  * Review</text>
+    <text x="520" y="554">User *  * CatalogArtist through ArtistBookmark</text>
+    <text x="520" y="590">Counted pairs: PortfolioItem and Application are</text>
+    <text x="520" y="610">one-to-many. Follow and Bookmark are many-to-many.</text>
+    <text x="520" y="630">ArtistBookmark is shown so the diagram matches the</text>
+    <text x="520" y="650">database. It is not a third counted many-to-many pair.</text>
+  </g>
+</svg>
