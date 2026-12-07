@@ -1,8 +1,8 @@
 # Design
 
-MuseLink class diagram for the open-ended project. The boxes are the Mongoose models. Artist, Producer, and IndustryProfessional share the User fields and each add their own.
+music-network class diagram for the open-ended project. The boxes are the Mongoose models. Artist, Producer, and IndustryProfessional share the User fields and each add their own.
 
-![MuseLink class diagram](muselink-classes.svg)
+![music-network class diagram](music-network-classes.svg)
 
 ## Counted relationships
 
